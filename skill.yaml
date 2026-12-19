@@ -1,0 +1,5 @@
+name: camera_transition
+title: Camera & Transitions
+description: Camera movement, transitions and narrative logic learned from a Douyin AIGC animation creator — shot-size ladders, foreground occlusion, low-angle hero shots, over-shoulder tracking, symmetry/perspective, hard cuts with match anchors, known-story-unknown-presentation narrative, with 30s/2min vertical adaptation formulas.
+category: Media
+include_in_prompt: true
